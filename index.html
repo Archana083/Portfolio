@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Archana | Freelance Frontend Developer</title>
-<meta name="description" content="Freelance frontend developer building fast, modern, mobile-friendly websites and landing pages for businesses.">
+<title>Archana | Web Developer & Freelance Developer</title>
+<meta name="description" content="Web developer with 3+ years of professional experience. Freelance websites and web applications using React, Vue.js, JavaScript, Framer and WordPress customisation.">
 <meta name="theme-color" content="#06060a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -251,6 +251,10 @@ header ul a.on::after,header ul a:hover::after{transform:scaleX(1)}
 @media(max-width:900px){.about{grid-template-columns:minmax(0,1fr)}.photo{max-width:420px}}
 @media(max-width:480px){.why{grid-template-columns:minmax(0,1fr)}}
 
+/* experience */
+.skill-grid .cell{min-height:170px}
+.skill-grid .cell h3{margin-top:0}
+
 /* faq */
 .faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,6vw,90px);align-items:start}
 .faq details{border-bottom:1px solid var(--line)}
@@ -334,6 +338,7 @@ footer .wordmark{width:100%}
     <a class="logo" href="#top"><b>A</b>Archana</a><!-- EDIT: your name -->
     <ul id="menu">
       <li><a href="#about">About</a></li>
+      <li><a href="#experience">Skills</a></li>
       <li><a href="#services">Services</a></li>
       <li><a href="#work">Work</a></li>
       <li><a href="#pricing">Pricing</a></li>
@@ -351,12 +356,12 @@ footer .wordmark{width:100%}
     <div>
       <div class="status rv"><span></span>Available for new projects</div>
       <h1 class="rv">Websites that <br><span class="rot"><em class="grad" id="word">convert.</em></span></h1>
-      <p class="rv">I'm <strong>Archana</strong>, a freelance frontend developer. I design and build <strong>fast, modern, mobile-first</strong> websites that make your business look premium and bring in real enquiries.</p><!-- EDIT: your name -->
+      <p class="rv">I'm <strong>Archana</strong>, a web developer with <strong>3+ years of professional experience</strong>. I build modern, responsive websites and web experiences for businesses, alongside my professional role.</p><!-- EDIT: your name -->
       <div class="ctas rv">
         <a class="btn primary mag" href="#contact">Start a project <span class="arr">→</span></a>
         <a class="btn outline mag" href="#work">View work</a>
       </div>
-      <div class="trust rv"><span>Free quote</span><span>Live in 7 days</span><span>Pay 50% after launch</span></div>
+      <div class="trust rv"><span>3+ years of experience</span><span>Freelance projects</span><span>India · Worldwide</span></div>
     </div>
 
     <div class="editor rv">
@@ -386,13 +391,27 @@ footer .wordmark{width:100%}
     <div>
       <div class="label rv">About me</div>
       <h2 class="rv">Hi, I'm <span class="grad">Archana.</span></h2><!-- EDIT: your name -->
-      <p class="big-p rv">I turn ideas into <em>clean, fast websites</em> that help businesses look professional and get more customers. No templates, no page builders: every site is hand-coded and built around your goals.</p>
+      <p class="big-p rv">I’m a web developer with <em>3+ years of professional experience</em>, creating responsive websites and practical web experiences. Alongside my professional work, I take on freelance projects and help businesses turn ideas into polished, user-friendly digital experiences.</p>
       <div class="why">
         <div class="rv"><b>Mobile-first</b><span>Most of your visitors are on phones, so I design for phones first.</span></div>
         <div class="rv"><b>Quick replies</b><span>Updates on WhatsApp. You always know where your project is.</span></div>
         <div class="rv"><b>On-time delivery</b><span>A clear timeline from day one, and I stick to it.</span></div>
         <div class="rv"><b>Support after launch</b><span>Need a change later? I'm one message away.</span></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="label rv">Experience &amp; skills</div>
+    <h2 class="rv">Practical experience. <span class="grad">Modern web skills.</span></h2>
+    <p class="sub rv">3+ years of professional web development experience, with freelance work focused on responsive websites and useful web experiences.</p>
+    <div class="bento skill-grid">
+      <div class="cell span2 rv"><h3>Frontend development</h3><p>React, Vue.js, JavaScript, HTML and CSS — building responsive interfaces and interactive website experiences.</p></div>
+      <div class="cell rv"><h3>Website platforms</h3><p>Framer and WordPress customisation, including content, layout and design changes.</p></div>
+      <div class="cell rv"><h3>Backend</h3><p>Django backend development and integration with frontend experiences.</p></div>
+      <div class="cell span2 rv"><h3>Currently learning</h3><p>Node.js — expanding backend JavaScript skills.</p></div>
     </div>
   </div>
 </section>
@@ -473,7 +492,7 @@ footer .wordmark{width:100%}
     <!-- More projects: these cards come from the "projects" list in the script at the bottom of this file -->
     <div class="more-h">
       <h3 class="rv">More <span class="grad">websites.</span></h3>
-      <p class="rv">Click any card to open the live website.</p>
+      <p class="rv">A selection of projects from my GitHub. Open a project to explore its source code.</p>
     </div>
     <div class="cards" id="cards"></div>
   </div>
@@ -550,7 +569,7 @@ footer .wordmark{width:100%}
   const $ = id => document.getElementById(id);
 
   // skills marquee (list is doubled for a seamless loop)
-  const skills = ['HTML5','CSS3','JavaScript','Bootstrap','Responsive design','Figma to code','SEO','Landing pages','WhatsApp integration','Fast loading'];
+  const skills = ['React','Vue.js','JavaScript','HTML5','CSS3','Framer','WordPress customisation','Django','Responsive design','Node.js · learning'];
   $('track').innerHTML = [...skills,...skills].map(s => `<span>${s}</span>`).join('');
 
   // services bento
@@ -589,11 +608,14 @@ footer .wordmark{width:100%}
      // { title:'Sharma Dental Clinic', type:'Clinic website', url:'https://example.com', img:'', tags:['HTML','CSS','JS'] },
   ========================================================== */
   const projects = [
-    // { title:'Website name', type:'Business website', url:'https://your-site-link.com', img:'', tags:['HTML','CSS','JavaScript'] },
+    { title:'ShopPulse', type:'E-commerce analytics & management dashboard', url:'https://github.com/Archana083/ShopPulse-Ecommerce-Dashboard', img:'', action:'View source code', tags:['Vue 3','TypeScript','Pinia','Vue Router','Tailwind CSS'] },
+    { title:'React Tour App', type:'Travel web application', url:'https://github.com/Archana083/React_Tour_App', img:'', action:'View source code', tags:['React','JavaScript'] },
+    { title:'Multi-vendor Project', type:'Marketplace project', url:'https://github.com/Archana083/MultivendorProject', img:'', action:'View source code', tags:['Web application','Marketplace'] },
+    { title:'EV Charging Station', type:'EV charging platform project', url:'https://github.com/Archana083/EvChargingStation', img:'', action:'View source code', tags:['Web application','EV charging'] },
   ];
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const shotOf = p => p.img || (p.url ? 'https://s.wordpress.com/mshots/v1/' + encodeURIComponent(p.url) + '?w=1200&h=1500' : '');
+  const shotOf = p => p.img || '';
   $('cards').innerHTML = projects.map(p => {
     const src = shotOf(p);
     const shot = src
@@ -604,7 +626,7 @@ footer .wordmark{width:100%}
     return `<a class="pc rv" href="${esc(p.url || '#')}" target="_blank" rel="noopener">${shot}
       <div class="body"><span class="type">${esc(p.type || '')}</span><h4>${esc(p.title || '')}</h4>
       <div class="tags">${(p.tags || []).map(t => `<span>${esc(t)}</span>`).join('')}</div>
-      <div class="go"><span>${esc(host || 'Visit website')}</span><i>↗</i></div></div></a>`;
+      <div class="go"><span>${esc(p.action || host || 'Visit website')}</span><i>↗</i></div></div></a>`;
   }).join('') + `<a class="pc next rv" href="#contact"><span class="plus">+</span><h4>Your website could be next</h4><p>Let's build something your customers will love.</p></a>`;
 
   // process
